@@ -3,7 +3,7 @@ name: Generate and Commit File
 on:
   workflow_dispatch:
   schedule:
-    - cron: '45 15 * * *'
+    - cron: '15 22 * * *'
 
 jobs:
   generate-and-commit:
