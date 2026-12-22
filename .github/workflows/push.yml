@@ -32,6 +32,6 @@ jobs:
         run: go test -v ./...
 
       - name: Lint
-        uses: golangci/golangci-lint-action@v10
+        uses: golangci/golangci-lint-action@v9
         with:
           install-mode: goinstall
